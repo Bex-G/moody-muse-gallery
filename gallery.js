@@ -10,7 +10,7 @@ function populate(items) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.setAttribute("aria-label", "view " + item.name);
-    btn.className = "gallery-image-btn";
+    btn.className = "gallery-img-btn";
     const img = document.createElement("img");
     img.src = item.img;
     img.alt = "";

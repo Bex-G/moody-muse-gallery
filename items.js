@@ -8,13 +8,18 @@ const items = [
     description:
       "This piece encourages us to be mindful of unnecessary lights to help our nocturnal friends keep the starry sky they’re used to, without bringing in harsh lighting when it can be prevented.",
   },
-  { name: "Heron", img: DOMAIN + "/heron.jpg", media: "", description: "" },
+  {
+    name: "Heron",
+    img: DOMAIN + "/heron.jpg",
+    media: "",
+    description:
+      "“Heron” is a piece of celebration, and returning to your true self through the fierce and freeing experience of being like one of these creatures—unrestrained and vulnerable to your true wants and desires.",
+  },
   {
     name: "The Green Lady",
     img: DOMAIN + "/green_lady.jpg",
     media: "Mixed Media",
-    description:
-      "“Heron” is a piece of celebration, and returning to your true self through the fierce and freeing experience of being like one of these creatures—unrestrained and vulnerable to your true wants and desires.",
+    description: "",
   },
   { name: "Footsie", img: DOMAIN + "/footsie.jpg", media: "", description: "" },
   {

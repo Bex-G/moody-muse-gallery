@@ -15,7 +15,7 @@
     />
 
     <title>Moody Muse Creations</title>
-    <link rel="icon" type="image/avif" href="./assets/favicon.png" />
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
     <link rel="stylesheet" href="styles.css" />
     <link
       rel="stylesheet"
@@ -41,15 +41,17 @@
           href="https://posthou.se/moodymusefieldnotes"
           target="_blank"
           rel="noopener noreferrer"
-          >Mail Club<span class="sr-only"> (opens in a new tab)</span>
+          aria-label="Moody Muse Field Notes Mail Club signup (opens in a new tab)"
+          >Mail Club
         </a>
         <a
           class="link-btn"
           href="https://www.etsy.com/shop/MoodyMuseCreations"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Moody Muse Creations Etsy shop (opens in a new tab)"
         >
-          Shop<span class="sr-only"> (opens in a new tab)</span></a
+          Shop</a
         >
         <a class="link-btn" href="#about">About</a>
       </nav>
@@ -57,8 +59,8 @@
 
     <main>
       <section>
-        <h1 class="fancy-font">Moody Muse Creations</h1>
-        <p id="subtitle">
+        <h1 class="fancy-font center-text">Moody Muse Creations</h1>
+        <p class="center-text">
           Mixed Media Paintings and Illustrations by Abigail Moody
         </p>
 
@@ -78,14 +80,14 @@
           <img class="modal-content" id="img01" alt="" />
           <div id="caption">
             <h3 id="imgName"></h3>
-            <i><h4 id="media"></h4></i>
+            <p id="media"></p>
             <p id="description"></p>
           </div>
         </div>
       </section>
 
       <section class="light-section">
-        <h2 class="fancy-font" class="no-wrap">Like What You See?</h2>
+        <h2 class="fancy-font no-wrap center-text">Like What You See?</h2>
         <div id="cta">
           <img id="rat" src="./assets/rat.png" alt="" />
           <div id="ctaBtnContainer">
@@ -94,9 +96,8 @@
               href="https://posthou.se/moodymusefieldnotes"
               target="_blank"
               rel="noopener noreferrer"
-              >Join Moody Muse Monthly Mail Club!<span class="sr-only">
-                (opens in a new tab)</span
-              >
+              aria-label="Moody Muse Field Notes Mail Club signup (opens in a new tab)"
+              >Join Moody Muse Monthly Mail Club!
             </a>
             <a
               id="about"
@@ -104,17 +105,16 @@
               href="https://www.etsy.com/shop/MoodyMuseCreations"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Moody Muse Creations Etsy shop (opens in a new tab)"
             >
-              Shop Original Paintings and Prints!<span class="sr-only">
-                (opens in a new tab)</span
-              ></a
+              Shop Original Paintings and Prints!</a
             >
           </div>
         </div>
       </section>
 
       <section>
-        <h2 class="fancy-font">About the Artist</h2>
+        <h2 class="fancy-font center-text">About the Artist</h2>
         <img
           id="aboutImg"
           src="./assets/about.jpg"
@@ -166,7 +166,9 @@
     </main>
 
     <footer>
-      <h2 class="fancy-font">Want to collaborate or commission a piece?</h2>
+      <h2 class="fancy-font center-text">
+        Want to collaborate or commission a piece?
+      </h2>
       <div id="contact">
         <div>
           <p class="center-text">Let's get in touch!</p>
