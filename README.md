@@ -1,1 +1,7 @@
-# moody-muse-gallery
+With this project, my ultimate goal was to do the simple things well.
+
+My sister is a small business owner and a professional artist who, in her own words, "hates computers." For several years now, she's been paying for a no-code website that doesn't accurately represent her business or her incredible talent, so this was my gift to her: a simple, modern, and occasionally whimsical site that she can "set and forget."
+
+Full transparency, this was not my first attempt at making this site. I previously spent a frankly upsetting amount of time constructing the bones of a full-stack website--something snazzy that she could use to maintain her own database, complete with CRUD operations, external storage, admin keys, and entirely too many dependencies for what she actually wanted. By the time I'd pared that project down to a basic MERN stack, I realized all my sister actually wanted was something that worked.
+
+In the end, my priorities were privacy, stability, accessibility and responsiveness. As such, I kept it incredibly straightforward with vanilla HTML, CSS and JavaScript. Gallery images are pulled from a public Cloudflare bucket with their file paths held in a simple array of JavaScript objects ({ src, title, alt, medium } so future me can add new artwork within seconds). With no backend, database, or third-party dependencies--and only intentionally public content--the attack surface is practically nonexistent, and no build step is required!
