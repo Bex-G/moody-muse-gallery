@@ -3,30 +3,38 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mixed media paintings and illustrations by Boise-based artist, naturalist, and educator Abigail Moody."
+    />
     <title>Moody Muse Creations</title>
+    <link rel="icon" type="image/avif" href="./assets/logo.avif" />
     <link rel="stylesheet" href="styles.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
     />
-    <style>
-      @import url("https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap");
-    </style>
-    <script type="module" src="gallery.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap"
+    />
+    <script type="module" src="gallery.js"></script>
   </head>
 
-  <body>
+  <body id="top">
     <header>
-      <a href="#top">
-        <img id="logo" src="./assets/logo.avif" alt="Moody Muse Creations" />
+      <a href="#top" aria-label="Moody Muse Creations - Back to top">
+        <img id="logo" src="./assets/logo.avif" alt="" />
       </a>
       <nav>
         <a
           class="link-btn"
-          href="http://posthou.se/moodymusefieldnotes"
+          href="https://posthou.se/moodymusefieldnotes"
           target="_blank"
           rel="noopener noreferrer"
-          >Mail Club
+          >Mail Club<span class="sr-only"> (opens in a new tab)</span>
         </a>
         <a
           class="link-btn"
@@ -34,7 +42,7 @@
           target="_blank"
           rel="noopener noreferrer"
         >
-          Shop</a
+          Shop<span class="sr-only"> (opens in a new tab)</span></a
         >
         <a class="link-btn" href="#about">About</a>
       </nav>
@@ -42,24 +50,47 @@
 
     <main>
       <section>
-        <h2 class="fancy-font">Moody Muse Creations</h2>
-        <h3 class="fancy-font">
+        <h1 class="fancy-font">Moody Muse Creations</h1>
+        <p id="subtitle" class="fancy-font">
           Mixed Media Paintings and Illustrations by Abigail Moody
-        </h3>
+        </p>
+
         <div id="gallery"></div>
+
+        <div
+          id="imgModal"
+          class="modal"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="imgName"
+          style="display: none"
+        >
+          <button id="closeBtn" type="button" aria-label="close modal">
+            &times;
+          </button>
+          <img class="modal-content" id="img01" alt="" />
+          <div id="caption">
+            <p id="imgName"></p>
+            <p id="media"></p>
+            <p id="description"></p>
+          </div>
+        </div>
       </section>
       <hr />
+
       <section>
         <h2 class="fancy-font">Like What You See?</h2>
         <div id="cta">
-          <img id="rat" src="assets/rat.png" alt="" />
+          <img id="rat" src="./assets/rat.png" alt="" />
           <div id="ctaBtnContainer">
             <a
               class="link-btn"
-              href="http://posthou.se/moodymusefieldnotes"
+              href="https://posthou.se/moodymusefieldnotes"
               target="_blank"
               rel="noopener noreferrer"
-              >Join the Moody Muse Monthly Mail Club!
+              >Join the Moody Muse Monthly Mail Club!<span class="sr-only">
+                (opens in a new tab)</span
+              >
             </a>
             <a
               class="link-btn"
@@ -67,15 +98,22 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              Shop Original Paintings and Prints!</a
+              Shop Original Paintings and Prints!<span class="sr-only">
+                (opens in a new tab)</span
+              ></a
             >
           </div>
         </div>
       </section>
       <hr />
-      <h2 id="about" class="fancy-font">About the Artist</h2>
+
       <section>
-        <img id="aboutImg" src="./assets/about.jpg" alt="" />
+        <h2 id="about" class="fancy-font">About the Artist</h2>
+        <img
+          id="aboutImg"
+          src="./assets/about.jpg"
+          alt="Portrait of artist Abigail Moody"
+        />
         <div id="aboutText">
           <p>
             I am a multidisciplinary artist, naturalist, and educator based in
@@ -88,7 +126,6 @@
             moments—often with humor expressed through anthropomorphized
             animals.
           </p>
-          <br />
           <details>
             <summary>Read more</summary>
             <p>
@@ -103,7 +140,6 @@
               serve as both my life’s journal and artistic expression, capturing
               fleeting moments that inform my larger compositions.
             </p>
-            <br />
             <p>
               I approach art as a form of inquiry. Rooted in my experience as a
               science teacher, my process begins with close observation of
@@ -113,7 +149,6 @@
               narrative reflects my belief that art can embody both precision
               and wonder.
             </p>
-            <br />
             <p>
               Through my practice, I aim to foster appreciation and stewardship
               of the natural world while celebrating the small, meaningful
@@ -129,21 +164,24 @@
       <div id="contact">
         <div>
           <p>Let's get in touch!</p>
-          <button class="icon-btn">
-            <a
-              href="https://www.instagram.com/moodymuse_creations/"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><i class="fa fa-instagram" aria-hidden="true"></i
-            ></a>
-          </button>
-          <button class="icon-btn">
-            <a href="mailto:contact.moodymuse@gmail.com"
-              ><i class="fa fa-envelope" aria-hidden="true"></i
-            ></a>
-          </button>
+          <a
+            class="icon-btn"
+            href="https://www.instagram.com/moodymuse_creations/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram (opens in a new tab)"
+            ><i class="fa fa-instagram" aria-hidden="true"></i
+          ></a>
+          <a
+            class="icon-btn"
+            href="mailto:contact.moodymuse@gmail.com"
+            aria-label="email Abigail Moody"
+            ><i class="fa fa-envelope" aria-hidden="true"></i
+          ></a>
         </div>
-        <img id="kitty" src="assets/kitty.avif" alt="click to meow" />
+        <button id="kittyBtn" type="button" aria-label="play cat meow sound">
+          <img src="assets/kitty.avif" alt="" />
+        </button>
       </div>
     </footer>
   </body>
