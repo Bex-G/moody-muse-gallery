@@ -9,6 +9,9 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
     />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap");
+    </style>
     <script type="module" src="gallery.js" defer></script>
   </head>
 
@@ -19,45 +22,129 @@
       </a>
       <nav>
         <a
+          class="link-btn"
           href="http://posthou.se/moodymusefieldnotes"
           target="_blank"
           rel="noopener noreferrer"
           >Mail Club
         </a>
         <a
+          class="link-btn"
           href="https://www.etsy.com/shop/MoodyMuseCreations"
           target="_blank"
           rel="noopener noreferrer"
         >
           Shop</a
         >
-        <!-- add links to page -->
-        <a href="">About</a>
-        <!-- add links to page -->
-        <a href="#bottom">Contact</a>
+        <a class="link-btn" href="#about">About</a>
       </nav>
     </header>
 
-    <main></main>
+    <main>
+      <section>
+        <h2 class="fancy-font">Moody Muse Creations</h2>
+        <h3 class="fancy-font">
+          Mixed Media Paintings and Illustrations by Abigail Moody
+        </h3>
+        <div id="gallery"></div>
+      </section>
+      <hr />
+      <section>
+        <h2 class="fancy-font">Like What You See?</h2>
+        <div id="cta">
+          <img id="rat" src="assets/rat.png" alt="" />
+          <div id="ctaBtnContainer">
+            <a
+              class="link-btn"
+              href="http://posthou.se/moodymusefieldnotes"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Join the Moody Muse Monthly Mail Club!
+            </a>
+            <a
+              class="link-btn"
+              href="https://www.etsy.com/shop/MoodyMuseCreations"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Shop Original Paintings and Prints!</a
+            >
+          </div>
+        </div>
+      </section>
+      <hr />
+      <h2 id="about" class="fancy-font">About the Artist</h2>
+      <section>
+        <img id="aboutImg" src="./assets/about.jpg" alt="" />
+        <div id="aboutText">
+          <p>
+            I am a multidisciplinary artist, naturalist, and educator based in
+            Boise, Idaho. My work bridges science and creativity, informed by my
+            background in biology and teaching, as well as my deep connection to
+            the ecosystems I explore. I create through two primary modes:
+            multimedia paintings that examine the relationships between plants,
+            animals, and their environments, and traditional and digital
+            illustrations that highlight the magic of small, everyday
+            moments—often with humor expressed through anthropomorphized
+            animals.
+          </p>
+          <br />
+          <details>
+            <summary>Read more</summary>
+            <p>
+              My practice moves between the field and studio. My paintings
+              develop through layered color and texture, evoking the richness
+              and complexity of ethereal as well as colorful flora and fauna
+              scenes. Alongside these works, I maintain a sketch-based practice
+              using watercolor, ink, and pencil, often created en plein air, as
+              well as digital illustration. For the latter, I utilize Procreate
+              with the goal of enjoying the versatility of the program but
+              creating artwork that looks traditionally made. These studies
+              serve as both my life’s journal and artistic expression, capturing
+              fleeting moments that inform my larger compositions.
+            </p>
+            <br />
+            <p>
+              I approach art as a form of inquiry. Rooted in my experience as a
+              science teacher, my process begins with close observation of
+              species in their habitats and expands through research and
+              storytelling, including engagement with local communities due to
+              my love of working with people. This integration of fieldwork and
+              narrative reflects my belief that art can embody both precision
+              and wonder.
+            </p>
+            <br />
+            <p>
+              Through my practice, I aim to foster appreciation and stewardship
+              of the natural world while celebrating the small, meaningful
+              moments that shape our lives.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
 
     <footer>
-      <div>
-        <h3>Let's keep in touch!</h3>
-        <button class="icon-btn">
-          <a
-            href="https://www.instagram.com/moodymuse_creations/"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><i class="fa fa-instagram" aria-hidden="true"></i
-          ></a>
-        </button>
-        <button class="icon-btn">
-          <a href="mailto:contact@moodymuse@gmail.com"
-            ><i class="fa fa-envelope" aria-hidden="true"></i
-          ></a>
-        </button>
+      <h2 class="fancy-font">Want to work together or commission a piece?</h2>
+      <div id="contact">
+        <div>
+          <p>Let's get in touch!</p>
+          <button class="icon-btn">
+            <a
+              href="https://www.instagram.com/moodymuse_creations/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i class="fa fa-instagram" aria-hidden="true"></i
+            ></a>
+          </button>
+          <button class="icon-btn">
+            <a href="mailto:contact.moodymuse@gmail.com"
+              ><i class="fa fa-envelope" aria-hidden="true"></i
+            ></a>
+          </button>
+        </div>
+        <img id="kitty" src="assets/kitty.avif" alt="click to meow" />
       </div>
-      <img src="./assets/kitty.avif" alt="" />
     </footer>
   </body>
 </html>
