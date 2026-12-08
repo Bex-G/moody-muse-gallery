@@ -3,10 +3,7 @@ import items from "./items.js";
 function populate(items) {
   const gallery = document.getElementById("gallery");
   const fragment = document.createDocumentFragment();
-  for (let i = 0; i < items.length; i++) {
-    const item = items[i];
-    const card = document.createElement("div");
-    card.className = "gallery-item";
+  for (const item of items) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.setAttribute("aria-label", "view " + item.name);
@@ -19,19 +16,18 @@ function populate(items) {
     btn.addEventListener("click", (e) => {
       openModal(item, e);
     });
-    card.append(btn);
-    fragment.append(card);
+    fragment.append(btn);
   }
   gallery.append(fragment);
 }
 
 let lastFocusedElement = null;
 const closeBtn = document.getElementById("closeBtn");
+const modal = document.getElementById("imgModal");
 
 function openModal(item, event) {
   if (!item) return;
 
-  const modal = document.getElementById("imgModal");
   const modalImg = document.getElementById("img01");
   const imgName = document.getElementById("imgName");
   const media = document.getElementById("media");
@@ -42,7 +38,6 @@ function openModal(item, event) {
   lastFocusedElement = event?.currentTarget || document.activeElement;
 
   modal.hidden = false;
-  modal.style.display = "block";
   modalImg.src = item.img || "";
   modalImg.alt = item.name || "Artwork preview";
   if (imgName) imgName.textContent = item.name || "";
@@ -55,10 +50,8 @@ function openModal(item, event) {
 }
 
 function closeModal() {
-  const modal = document.getElementById("imgModal");
   if (!modal) return;
 
-  modal.style.display = "none";
   modal.hidden = true;
 
   if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
@@ -75,8 +68,7 @@ if (closeBtn) {
 }
 
 document.addEventListener("keydown", (event) => {
-  const modal = document.getElementById("imgModal");
-  const isOpen = modal && !modal.hidden && modal.style.display !== "none";
+  const isOpen = modal && !modal.hidden;
 
   if (event.key === "Escape" && isOpen) {
     closeModal();
@@ -84,7 +76,7 @@ document.addEventListener("keydown", (event) => {
 });
 
 // just for fun!
-const audio = new Audio("./assets/meow.mp3");
+const audio = new Audio("./assets/sounds/meow.mp3");
 
 const kittyBtn = document.getElementById("kittyBtn");
 if (kittyBtn) {

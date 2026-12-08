@@ -3,37 +3,33 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <meta property="og:title" content="Moody Muse Creations" />
     <meta property="og:type" content="website" />
-    <!-- to be updated upon publishing -->
-    <!-- <meta property="og:url" content="https://example.com" /> -->
-    <!-- <meta property="og:image" content="./assets" /> -->
+    <meta property="og:url" content="https://moodymusecreations.com" />
     <meta
-      name="description"
+      property="og:image"
+      content="https://moodymusecreations.com/assets/images/favicon.png"
+    />
+    <meta
+      property="og:description"
       content="Mixed media paintings and illustrations by Boise-based artist, naturalist, and educator Abigail Moody."
     />
 
     <title>Moody Muse Creations</title>
-    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <link rel="icon" type="image/png" href="./assets/images/favicon.png" />
     <link rel="stylesheet" href="styles.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap"
-    />
+
     <script type="module" src="gallery.js"></script>
   </head>
 
-  <body id="top">
+  <body>
     <header>
-      <a href="#top" aria-label="Moody Muse Creations - Back to top">
-        <img id="logo" src="./assets/logo.avif" alt="" />
+      <a href="#" aria-label="Moody Muse Creations - Back to top">
+        <img id="logo" src="./assets/images/logo.png" alt="" />
       </a>
       <nav>
         <a
@@ -59,7 +55,7 @@
 
     <main>
       <section>
-        <h1 class="fancy-font center-text">Moody Muse Creations</h1>
+        <h1 class="center-text">Moody Muse Creations</h1>
         <p class="center-text">
           Mixed Media Paintings and Illustrations by Abigail Moody
         </p>
@@ -72,7 +68,7 @@
           role="dialog"
           aria-modal="true"
           aria-labelledby="imgName"
-          style="display: none"
+          hidden
         >
           <button id="closeBtn" type="button" aria-label="close modal">
             &times;
@@ -87,9 +83,9 @@
       </section>
 
       <section class="light-section">
-        <h2 class="fancy-font no-wrap center-text">Like What You See?</h2>
+        <h2 class="no-wrap center-text">Like What You See?</h2>
         <div id="cta">
-          <img id="rat" src="./assets/rat.png" alt="" />
+          <img id="rat" src="./assets/images/rat.png" alt="" />
           <div id="ctaBtnContainer">
             <a
               class="link-btn"
@@ -100,7 +96,6 @@
               >Join Moody Muse Monthly Mail Club!
             </a>
             <a
-              id="about"
               class="link-btn"
               href="https://www.etsy.com/shop/MoodyMuseCreations"
               target="_blank"
@@ -113,11 +108,11 @@
         </div>
       </section>
 
-      <section>
-        <h2 class="fancy-font center-text">About the Artist</h2>
+      <section id="about">
+        <h2 class="center-text">About the Artist</h2>
         <img
           id="aboutImg"
-          src="./assets/about.jpg"
+          src="./assets/images/about.jpg"
           alt="Portrait of artist Abigail Moody"
         />
         <div id="aboutText">
@@ -166,9 +161,7 @@
     </main>
 
     <footer>
-      <h2 class="fancy-font center-text">
-        Want to collaborate or commission a piece?
-      </h2>
+      <h2 class="center-text">Want to collaborate or commission a piece?</h2>
       <div id="contact">
         <div>
           <p class="center-text">Let's get in touch!</p>
@@ -190,7 +183,7 @@
           </div>
         </div>
         <button id="kittyBtn" type="button" aria-label="play cat meow sound">
-          <img src="assets/kitty.avif" alt="" />
+          <img src="./assets/images/kitty.avif" alt="" />
         </button>
       </div>
     </footer>
